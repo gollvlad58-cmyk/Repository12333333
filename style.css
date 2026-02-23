@@ -1,1 +1,69 @@
+/* Основные настройки для всей страницы */
+body {
+    font-family: Arial, sans-serif;  /* Простой шрифт */
+    max-width: 800px;                /* Чтобы не растягивалось на весь экран */
+    margin: 20px auto;               /* Выравнивание по центру */
+    padding: 0 20px;                  /* Отступы по бокам */
+    background-color: #f5f5f5;        /* Светло-серый фон */
+}
 
+/* Заголовок */
+h1 {
+    color: #333;                      /* Темно-серый цвет */
+    text-align: center;                /* По центру */
+}
+
+/* Блок с формой */
+.form {
+    background: white;                 /* Белый фон */
+    padding: 20px;                     /* Внутренние отступы */
+    border-radius: 8px;                /* Скругленные углы */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);  /* Легкая тень */
+    margin-bottom: 20px;                /* Отступ снизу */
+}
+
+/* Поля ввода */
+input {
+    width: 100%;                       /* На всю ширину */
+    padding: 10px;                      /* Внутренние отступы */
+    margin: 5px 0 15px 0;               /* Отступы: сверху 5px, снизу 15px */
+    border: 1px solid #ddd;             /* Серая рамка */
+    border-radius: 4px;                 /* Скругление */
+    font-size: 16px;                    /* Размер шрифта */
+    box-sizing: border-box;              /* Чтобы padding не увеличивал ширину */
+}
+
+/* Кнопка */
+button {
+    background-color: #4CAF50;          /* Зеленый цвет */
+    color: white;                        /* Белый текст */
+    padding: 12px 20px;                  /* Отступы внутри кнопки */
+    border: none;                        /* Убираем рамку */
+    border-radius: 4px;                  /* Скругление */
+    cursor: pointer;                      /* Курсор-рука при наведении */
+    font-size: 16px;                      /* Размер шрифта */
+    width: 100%;                          /* На всю ширину */
+}
+
+/* Эффект при наведении на кнопку */
+button:hover {
+    background-color: #45a049;           /* Чуть темнее зеленый */
+}
+
+/* Карта */
+#map {
+    height: 400px;                        /* Высота карты */
+    border: 2px solid #333;               /* Темная рамка */
+    border-radius: 8px;                   /* Скругленные углы */
+    margin-bottom: 20px;                   /* Отступ снизу */
+}
+
+/* Блок с результатом */
+#result {
+    background: white;                     /* Белый фон */
+    padding: 20px;                          /* Внутренние отступы */
+    border-radius: 8px;                     /* Скругленные углы */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);  /* Тень */
+    font-size: 18px;                         /* Крупный текст */
+    text-align: center;                      /* Текст по центру */
+}
