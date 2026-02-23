@@ -1,1 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>День рождения на карте</title>
+    
+    <!-- Подключаем стили библиотеки для карты -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <!-- Подключаем наши собственные стили -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Заголовок страницы -->
+    <h1>🎂 День рождения на карте</h1>
+    <p>Введите дату рождения и город, чтобы увидеть точку на карте и время до праздника</p>
 
+    <!-- Блок с формой для ввода -->
+    <div class="form">
+        <!-- Поле для даты -->
+        <input type="date" id="birthday-input" placeholder="Дата рождения">
+        
+        <!-- Поле для города -->
+        <input type="text" id="city-input" placeholder="Город (например, Москва)">
+        
+        <!-- Кнопка для запуска -->
+        <button id="show-btn">Показать на карте</button>
+    </div>
+
+    <!-- Здесь будет отображаться карта -->
+    <div id="map"></div>
+
+    <!-- Здесь будет результат (сколько осталось времени) -->
+    <div id="result">
+        <p>⏳ Введите данные и нажмите кнопку</p>
+    </div>
+
+    <!-- Подключаем библиотеку для карты -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <!-- Подключаем наш главный скрипт -->
+    <script src="script.js"></script>
+</body>
+</html>
